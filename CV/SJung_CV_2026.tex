@@ -1,0 +1,95 @@
+\documentclass[10.5pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[margin=0.7in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage[svgnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[colorlinks=true,urlcolor=NavyBlue,linkcolor=NavyBlue]{hyperref}
+\usepackage{microtype}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+\titleformat{\section}{\large\bfseries\scshape\color{NavyBlue}}{}{0pt}{}[\vspace{-5pt}\textcolor{NavyBlue}{\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\setlist[itemize]{leftmargin=1.3em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+
+\newcommand{\role}[4]{\textbf{#1}\hfill #2\\\textit{#3}\hfill\textit{#4}\par\vspace{1pt}}
+\newcommand{\me}{\textbf{Jung SC}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Segun C. Jung, PhD, MBA}\\[3pt]
+Director of Bioinformatics \textbullet{} Clinical Oncology Genomics\\[2pt]
+Southern California \textbullet{} \href{mailto:dauss75@gmail.com}{dauss75@gmail.com} \textbullet{} \href{https://www.linkedin.com/in/segunjung/}{linkedin.com/in/segunjung} \textbullet{} \href{http://dauss75.github.io/}{dauss75.github.io}
+\end{center}
+
+\section{Summary}
+Bioinformatics leader with eight years building and leading clinical oncology genomics teams, taking somatic NGS pipelines from development through validation, launch, and routine clinical operation. Led a team of four at both NeoGenomics and Fulgent, and built the HPC and pipeline infrastructure behind regulated heme and solid tumor assays. Earlier experience building a cloud-based genomics platform on AWS and publishing on reproducible, FAIR data science. Experienced partnering with bench scientists, clinical stakeholders, and biopharma clients.
+
+\section{Core Strengths}
+\textbf{Clinical genomics:} somatic NGS pipelines (DNA/RNA, SNV/INDEL, CNV, MSI, fusions), TSO500/DRAGEN, variant tiering and curation, LDT validation and launch\\
+\textbf{Platforms:} HPC, AWS, Galaxy, workflow development and QC, reporting and curation tools\\
+\textbf{Leadership:} hiring and managing teams of four, biopharma and Sequencing-as-a-Service programs, regulatory (MolDX) submissions\\
+\textbf{Languages:} Python, R, shell, C++, Git
+
+\section{Experience}
+\role{Fulgent Genetics}{2025 -- present}{Director of Bioinformatics (Somatic)}{El Monte, CA}
+\begin{itemize}
+  \item Lead a team of four developing somatic pipelines for the Lumera NGS Heme and Solid products, including the Heme 2.0 platform on hg38.
+  \item Launched the Heme 2.0 RNA pipeline (Q4 2026). Completed the Heme 2.0 DNA pipeline, now in validation and LIMS deployment, cutting runtime from ${\sim}8$ to ${\sim}3$ hours (${\sim}60\%$) while adding variant tier classification, enhanced QC (sex check, contamination), phasing, and BAM-level confirmation of actionable variants, with improved SNV/INDEL sensitivity and specificity over the production pipeline.
+  \item Completed validation of CNV deletion detection for TSO500 and led revalidation of the Heme RNA IGH fusion and over-expression assay.
+  \item Built clinical reporting tools: a Curator Assistant for pertinent negatives and clinical notes, and an internal somatic oncology database consolidating reported heme and solid variants.
+  \item Lead Sequencing-as-a-Service and biopharma programs. Support MolDX submissions and assay validation documentation.
+\end{itemize}
+
+\vspace{4pt}
+\role{NeoGenomics Laboratories}{2018 -- 2025}{Director of Clinical Bioinformatics (2023--2025)}{Aliso Viejo, CA}
+\textit{Previously: Associate Director, R\&D and Clinical Bioinformatics (2021--2023); Principal Scientist (2019--2021); Sr. Bioinformatics Scientist (2018--2019)}\par\vspace{1pt}
+\begin{itemize}
+  \item Hired and managed a team of four bioinformaticians; promoted three times, from Sr. Bioinformatics Scientist to Director.
+  \item Built, optimized, and maintained the HPC environment supporting clinical sequencing operations.
+  \item Developed and maintained clinical DNA and RNA NGS pipelines, including blacklist, hotspot, MSI, and CNV modules.
+  \item Partnered with bench scientists and stakeholders on LDT validation and launch.
+  \item Developed a wrapper pipeline with QC and hotspot analysis for Illumina's TSO500 and TSO500 ctDNA DRAGEN pipelines.
+\end{itemize}
+
+\vspace{4pt}
+\role{University of Chicago, Globus Genomics}{2016 -- 2018}{Biomedical Informatics Consultant}{Chicago, IL}
+\begin{itemize}
+  \item Core developer (front end and back end) of Globus Genomics, a Galaxy-based cloud platform for NGS analysis running on AWS EC2 (Python, R, shell, XML, Git).
+  \item Led best-practice NGS workflow projects with academic and industry partners, including UIC, Institute for Systems Biology, Colgate-Palmolive, UPenn, Boston University, and Fred Hutchinson Cancer Center.
+  \item Implemented a variant classifier for rare pathogenic variants using gnomAD and ACMG/AMP guidelines for a genetic screening project.
+\end{itemize}
+
+\vspace{4pt}
+\role{Postdoctoral Fellow}{2013 -- 2015}{Wistar Institute; Northwestern University Feinberg School of Medicine}{PA; IL}
+\begin{itemize}
+  \item Analyzed RNA-seq, WES, SNP array, miRNA-seq, and ChIP-seq data in cancer genomics, including regulatory SNPs and copy number analysis in prostate cancer, using statistical and machine learning methods (R).
+\end{itemize}
+
+\section{Selected Publications}
+\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.5pt,topsep=2pt,label={\arabic*.}]
+  \item Skol AD, \me, et al. Integration of genomics and transcriptomics predicts diabetic retinopathy susceptibility genes. \textit{eLife}. 2020;9:e59980.
+  \item Funk CC, Casella AM, \me, et al. Atlas of transcription factor binding sites from ENCODE DNase hypersensitivity data across 27 tissue types. \textit{Cell Reports}. 2020;32(7):108029.
+  \item Madduri R, Chard K, D'Arcy M, \me, et al. Reproducible big data science: a case study in continuous FAIRness. \textit{PLoS One}. 2019;14(4):e0213013.
+  \item Mulder NJ, et al. (H3ABioNet Consortium, including \me). Development of bioinformatics infrastructure for genomics research in H3Africa. \textit{Global Heart}. 2017.
+  \item Jin H, \me, DebRoy AR, Davuluri RV. Identification and validation of regulatory SNPs that modulate transcription factor chromatin binding and gene expression in prostate cancer. \textit{Oncotarget}. 2016;7(34):54616--54626.
+  \item \me, Bi Y, Davuluri RV. Evaluation of data discretization methods to derive platform independent isoform expression signatures for multi-class tumor subtyping. \textit{BMC Genomics}. 2015;16(Suppl 11):S3.
+\end{enumerate}
+\normalsize
+19 peer-reviewed publications in total; full list available on request.\\[3pt]
+\textbf{Grant:} NSF STTR Phase I (IIP-1648937), Co-PI. High-performance clinical analysis platform to support precision medicine.
+
+\section{Education}
+\textbf{PhD, Computational Biology}, New York University \hfill 2013\\
+\textbf{MBA}, University of Arizona Global Campus \hfill 2023\\
+\textbf{MSc, Biomedical Engineering}, Drexel University \hfill 2007\\
+\textbf{BE, Information Technology}, Korea University of Technology and Education \hfill 2003
+
+\end{document}

@@ -1,82 +1,103 @@
 <!DOCTYPE html>
-<html>
- <head>
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
-  <link rel="stylesheet" href="css/layout.css" type="text/css" />
-  <title>Segun C. Jung (정세근, 丁世根)</title>
- </head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Segun C. Jung (정세근, 丁世根)</title>
+  <meta name="description" content="Research and open-source projects by Segun C. Jung: cloud genomics, cancer genomics analysis, machine learning, and RNA structure modeling.">
+  <meta property="og:title" content="Research | Segun C. Jung (정세근, 丁世根)">
+  <meta property="og:description" content="Research and open-source projects by Segun C. Jung: cloud genomics, cancer genomics analysis, machine learning, and RNA structure modeling.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/layout.css?v=20261206">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">Segun C. Jung</a>
+      <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="pubs.html">Publications</a>
+      <a href="pres.html">Presentations</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="running.html">Running</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <h1>Research and projects</h1>
+      <p class="lede"> My recent work is in private company repositories in bitbucket.</p>
+      <h2>Reproducible cloud genomics (Globus Genomics)</h2>
+      <div class="project">
+        <h3><a href="https://github.com/globusgenomics/genomics-footprint" target="_blank" rel="noopener">Reproducible big data science: genomics footprint workflow</a></h3>
+        <figure class="wide"><img src="images/footprint_workflow.png" alt="Genomics footprint workflow diagram" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3><a href="https://github.com/dauss75/galaxy_10xgenomics_single-cell" target="_blank" rel="noopener">Single-cell RNA: 10x Genomics Cell Ranger Galaxy wrapper</a></h3>
+        <figure class="wide"><img src="images/cellranger_workflow.png" alt="Cell Ranger Galaxy workflow diagram" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3><a href="https://github.com/dauss75/gdc_snp" target="_blank" rel="noopener">Cancer type classification from SNP data using deep learning (GDC)</a></h3>
+        <figure class="wide"><img src="images/dnn.png" alt="Deep neural network diagram" loading="lazy"></figure>
+      </div>
+      <ul class="bullets">
+        <li><a href="https://github.com/dauss75/microbiome" target="_blank" rel="noopener">Microbiome analysis workflows</a></li>
+        <li><a href="https://github.com/dauss75/mouse_microarray_analysis" target="_blank" rel="noopener">Mouse microarray analysis</a></li>
+      </ul>
+      <h2>Cancer genomics analysis</h2>
+      <div class="project">
+        <h3>Data discretization for platform-independent tumor subtyping</h3>
+        <figure class="small"><img src="images/data_discretization.png" alt="Data discretization schematic" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>Identifying potential regulatory SNPs for prostate cancer</h3>
+        <figure class="small"><img src="images/Identification_of_potential_regulatory_SNPs_for_PCa.png" alt="Regulatory SNP identification workflow" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>Identifying risk SNPs</h3>
+        <figure class="small"><img src="images/Identify_risk_SNPs.png" alt="Risk SNP identification workflow" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>Effect of CpG-SNP pairs on overall survival</h3>
+        <figure class="small"><img src="images/Identifying_CpG–SNP.png" alt="CpG-SNP pair survival analysis" loading="lazy"></figure>
+      </div>
+      <h2>Machine learning</h2>
+      <div class="project">
+        <h3>NBmirTar: naive Bayes microRNA target prediction</h3>
+        <figure class="small"><img src="images/NBmirTar.png" alt="NBmirTar schematic" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>One-class classification</h3>
+        <figure class="small"><img src="images/one-class_classification.png" alt="One-class classification schematic" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>SVM-RCE: recursive cluster elimination</h3>
+        <figure class="small"><img src="images/SVM-RCE.png" alt="SVM-RCE schematic" loading="lazy"></figure>
+      </div>
+      <h2>RNA 3D structure modeling</h2>
+      <div class="project">
+        <h3>RNA 4-way junction interconversion (molecular dynamics)</h3>
+        <figure class="small"><img src="images/RNA_junction_interconversion.png" alt="RNA junction interconversion" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>Intramolecular RNA-RNA long-range interactions</h3>
+        <figure class="small"><img src="images/Intramolecular_RNA–RNA_long-range_interactions.png" alt="Long-range RNA interactions" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>Modeling RNA junctions from 2D to 3D</h3>
+        <figure class="small"><img src="images/modeling_RNA_junctions_from_2D_to_3D.png" alt="RNA junction 2D to 3D modeling" loading="lazy"></figure>
+      </div>
+      <div class="project">
+        <h3>RNA junction to 3D graph</h3>
+        <figure class="small"><img src="images/RNA_junction_to_graph.png" alt="RNA junction graph representation" loading="lazy"></figure>
+      </div>
 
- <body>
-  <div id="container">
-   <div id="nav">
-    <ul>
-     <li><a href=".">Home</a></li>
-     <li><a href="pubs.html">Publications</a></li>
-     <li><a href="pres.html">Presentations</a></li>
-     <li><a href="research.html">Research</a></li>
-     <li><a href="running.html">Running</a></li>
-     <li><a href="family.html">Family pictures</a></li>
-    </ul>
-   </div>
-   <hr />
-
-   <p>My projects are routinely upated at git repo <a href="https://github.com/dauss75/" style="color: #0000ff" target="_blank"> https://github.com/dauss75/ </a></p><br/>
-
-   <h2>Globus Genomics</h2>
-   <li>Reproducible big data science:  <a href="https://github.com/globusgenomics/genomics-footprint" style="color: #0000ff"  target="_blank"> https://github.com/globusgenomics/genomics-footprint</a><br/>
-       <img src="images/footprint_workflow.png" width="600" alt="footprint workflow" />
-    </li>
-    <br/>
-    <li>Single-cell RNA (10X genomics cellranger galaxy wrapper):  <a href="https://github.com/dauss75/galaxy_10xgenomics_single-cell" style="color: #0000ff"  target="_blank"> https://github.com/dauss75/galaxy_10xgenomics_single-cell</a><br/>
-        <img src="images/cellranger_workflow.png" width="600" alt="cellranger workflow" />
-
-    </li>
-    <br/>
-    <li>SNP data based GDC cancer type classification using deep learning:  <a href="https://github.com/dauss75/gdc_snp" style="color: #0000ff"  target="_blank"> https://github.com/dauss75/gdc_snp</a><br/>
-        <img src="images/dnn.png" width="600" alt="deep neural network" />
-
-    </li>
-    <br/>
-   <li>microbiome: <a href="https://github.com/dauss75/microbiome" style="color: #0000ff"  target="_blank">  https://github.com/dauss75/microbiome</a>
-   </li>
-   <li>mouse microarray: <a href="https://github.com/dauss75/mouse_microarray_analysis"  style="color: #0000ff"  target="_blank"> https://github.com/dauss75/mouse_microarray_analysis</a><
-   </li>
-
-     <hr />
-
-   <h2>NGS Analysis</h2>
-   <li>Data discretization<br/>
-   <img src="images/data_discretization.png" width="400" alt="data_discretization" /></li><br/>
-   <li>Identification of potential regulatory SNPs for prostate cancer (PCa) <br/>
-   <img src="images/Identification_of_potential_regulatory_SNPs_for_PCa.png" width="400" alt="Identification_of_potential_regulatory_SNPs_for_PCa" /></li><br/>
-   <li>Identify risk SNPs <br/>
-   <img src="images/Identify_risk_SNPs.png" width="400" alt="Identify_risk_SNPs" /></li><br/>
-   <li>Identifying a significant effect of CpG–SNP pairs on the overall survival <br/>
-   <img src="images/Identifying_CpG–SNP.png" width="400" alt="Identifying_CpG–SNP" /></li>
-
-   <hr />
-   <h2>Machine Learning</h2>
-   <li>NBmirTar<br/>
-  <img src="images/NBmirTar.png" width="400" alt="NBmirTar" /></li>
-   <li>One-class classification <br/>
-   <img src="images/one-class_classification.png" width="400" alt="one-class classification" /></li>
-   <li>SVM-RCE <br/>
-   <img src="images/SVM-RCE.png" width="400" alt="SVM-RCE" /></li>
-
-   <hr />
-
-   <h2>MD simulations for RNA 3D structure</h2>
-
-   <li>RNA 4-way junction interconversion<br/>
-   <img src="images/RNA_junction_interconversion.png" width="400" alt="RNA_junction_interconversion" /></li><br/>
-   <li>Intramolecular RNA–RNA long-range interactions <br/>
-   <img src="images/Intramolecular_RNA–RNA_long-range_interactions.png" width="400" alt="Intramolecular_RNA–RNA_long-range_interactions" /></li><br/>
-
-   <h2>RNA junctions</h2>
-   <li>modeling RNA junctions from 2D to 3D <br/>
-   <img src="images/modeling_RNA_junctions_from_2D_to_3D.png" width="400" alt="modeling_RNA_junctions_from_2D_to_3D" /></li><br/>
-   <li>RNA junction to 3D graph <br/>
-   <img src="images/RNA_junction_to_graph.png" width="400" alt="RNA_junction_to_graph" /></li><br/>
-  </div>
- </body>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      &copy; 2026 Segun C. Jung. Views expressed here are my own and do not represent those of my employer.
+    </div>
+  </footer>
+</body>
 </html>
